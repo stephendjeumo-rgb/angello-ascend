@@ -3,7 +3,9 @@ import { useState, type ReactNode } from "react";
 import { Download, Facebook, Heart, Linkedin, Mail, MapPin, Menu, Phone, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
-import logoAsset from "@/assets/angello-logo.png.asset.json";
+
+// Keep the school logo in public so it also ships with external deployments.
+const logoAsset = { url: "/angello-logo.png" };
 
 const whatsappUrl = "https://wa.me/237678509942?text=Bonjour%20ANGELLO%20School%2C%20je%20souhaite%20obtenir%20des%20informations.%20Merci.";
 
